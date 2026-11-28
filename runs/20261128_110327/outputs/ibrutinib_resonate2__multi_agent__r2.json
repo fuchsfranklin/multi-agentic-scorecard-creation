@@ -1,0 +1,224 @@
+{
+ "trial": "ibrutinib_resonate2",
+ "approach": "multi_agent",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.16,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Ibrutinib significantly prolonged overall survival; the estimated survival rate at 24 months was 98% with ibrutinib versus 85% with chlorambucil, with a relative risk of death that was 84% lower in the ibrutinib group than in the chlorambucil group (hazard ratio, 0.16; P=0.001).",
+   "source_id": "PMID:26639149"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Hypertension",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Febrile neutropenia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Febrile neutropenia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Cellulitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 5.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Syncope",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Syncope",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Neutropenia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 10.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Neutropenia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 18.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Anemia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 6.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Anemia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 8.0,
+    "source_id": "PMC4722809"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Efficacy is the hazard ratio for death (0.16) from the first-listed advanced-disease measure reported. Grade 3-4 toxicities are taken from the adverse-event table in the PMC document. Neutropenia and anemia were added as clinically meaningful table entries. Thrombocytopenia, decreased platelet count and hyponatremia were left out as lab-type findings. No per-arm data on palliation, QoL, TFI or unresolved toxicity are reported."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 17529,
+   "completion_tokens": 1596,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.008606475,
+   "latency_s": 10.44,
+   "generation_id": "gen-1795882312-A6w0wQtOShhvDTLK0oGl"
+  },
+  {
+   "step": "review",
+   "model": "anthropic/claude-haiku-5.5",
+   "prompt_tokens": 26405,
+   "completion_tokens": 3272,
+   "reasoning_tokens": 1292,
+   "cost_usd": 0.0042765,
+   "latency_s": 12.35,
+   "generation_id": "gen-1795882323-4W559ZFwA2eINprFFYRp"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": [
+  "Added grade 3-4 neutropenia for experimental (10%) and control (18%) arms from the adverse-event table.",
+  "Added grade 3-4 anemia for experimental (6%) and control (8%) arms from the adverse-event table.",
+  "Removed the unsupported claim that exclusions followed ASCO framework criteria; rewrote notes to describe the actual basis for the toxicity list.",
+  "Verified efficacy measure, hazard ratio, quote and source; all were supported and left unchanged.",
+  "Verified existing toxicity percentages against the adverse-event table; all were correct and left unchanged.",
+  "Verified bonus fields (no tail, palliation, QoL, TFI or unresolved toxicity evidence); left unchanged."
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "trial": "trastuzumab_b31_n9831",
+ "approach": "full_context",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.63,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Adding trastuzumab to chemotherapy led to a 37% relative improvement in OS (hazard ratio [HR], 0.63; 95% CI, 0.54 to 0.73; P < .001) and an increase in 10-year OS rate from 75.2% to 84%.",
+   "source_id": "PMID:25332249"
+  },
+  "toxicity_not_assessable": true,
+  "toxicities": [],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "PMID:16236738 also noted a 33% reduction in the risk of death (P=0.015) and hr_dfs of 0.48, while definitive OS analysis in PMID:25332249 reports HR 0.63 for OS (death). Full comprehensive adverse event tables are not included in the provided text."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 26241,
+   "completion_tokens": 374,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.004703025,
+   "latency_s": 4.73,
+   "generation_id": "gen-1795881978-svTOcvpREZlZNKWMqJuf"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

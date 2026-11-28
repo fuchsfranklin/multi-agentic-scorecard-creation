@@ -1,0 +1,179 @@
+{
+ "trial": "ibrutinib_resonate2",
+ "approach": "full_context",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.16,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Ibrutinib significantly prolonged overall survival; the estimated survival rate at 24 months was 98% with ibrutinib versus 85% with chlorambucil, with a relative risk of death that was 84% lower in the ibrutinib group than in the chlorambucil group (hazard ratio, 0.16; P=0.001).",
+   "source_id": "PMID:26639149"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Hypertension",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Febrile neutropenia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Febrile neutropenia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Cellulitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 5.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Syncope",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Syncope",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Efficacy is reported as hazard ratio for death (hr_death = 0.16). Clinical laboratory findings (neutropenia, anemia, hyponatremia, thrombocytopenia, decreased platelet count) were excluded from toxicity scoring per ASCO framework criteria."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 17529,
+   "completion_tokens": 1596,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.008606475,
+   "latency_s": 10.95,
+   "generation_id": "gen-1795882233-fpODx5tlYTFiNQGIE1JZ"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

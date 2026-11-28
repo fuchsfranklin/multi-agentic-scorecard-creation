@@ -1,0 +1,211 @@
+{
+ "trial": "ibrutinib_resonate2",
+ "approach": "rag",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.16,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "The overall survival rate at 24 months was 98% with ibrutinib versus 85% with chlorambucil, with a relative risk of death with ibrutinib that was 84% lower than that with chlorambucil (hazard ratio, 0.16; 95% CI, 0.05 to 0.56; P = 0.001)",
+   "source_id": "PMC4722809#10"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 38.0,
+    "source_id": "PMC4722809#11"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 5.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Hypertension",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Hypertension",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809#20"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Cellulitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Cellulitis",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Syncope",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809#21"
+   },
+   {
+    "name": "Syncope",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809#21"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Overall survival hazard ratio reported as first efficacy measure for advanced disease setting. Lab-only toxicities (e.g., neutropenia, anemia, thrombocytopenia, hyponatremia) excluded."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 12273,
+   "completion_tokens": 1711,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.0086118,
+   "latency_s": 12.22,
+   "generation_id": "gen-1795882187-YtlNtrKrxHd96TokNHjl"
+  }
+ ],
+ "retrieved_chunks": [
+  "NCT01722487#1",
+  "NCT01722487#11",
+  "NCT01722487#13",
+  "NCT01722487#4",
+  "NCT01722487#7",
+  "PMC4722809#0",
+  "PMC4722809#10",
+  "PMC4722809#11",
+  "PMC4722809#12",
+  "PMC4722809#13",
+  "PMC4722809#15",
+  "PMC4722809#16",
+  "PMC4722809#17",
+  "PMC4722809#18",
+  "PMC4722809#2",
+  "PMC4722809#20",
+  "PMC4722809#21",
+  "PMC4722809#3",
+  "PMC4722809#6",
+  "PMC4722809#7",
+  "PMC4722809#8",
+  "PMC4722809#9",
+  "PMID:26639149#0",
+  "PMID:26639149#1"
+ ],
+ "review_changes": null
+}

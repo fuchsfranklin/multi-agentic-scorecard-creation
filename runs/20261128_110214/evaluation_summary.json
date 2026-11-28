@@ -1,0 +1,78 @@
+{
+ "closed_book": {
+  "runs": 1,
+  "failed": 0,
+  "nhb_mae": 0.6,
+  "within_5": 1,
+  "within_10": 1,
+  "hr_correct": 0,
+  "measure_correct": 0,
+  "bonus_flags_correct": 1,
+  "quotes_verbatim": "0/0",
+  "cost_usd": 0.0032,
+  "by_trial": {
+   "ipilimumab_eortc18071": {
+    "mean_error": 0.6,
+    "spread": 0.0,
+    "n": 1
+   }
+  }
+ },
+ "full_context": {
+  "runs": 1,
+  "failed": 0,
+  "nhb_mae": 7.6,
+  "within_5": 0,
+  "within_10": 1,
+  "hr_correct": 1,
+  "measure_correct": 1,
+  "bonus_flags_correct": 1,
+  "quotes_verbatim": "1/1",
+  "cost_usd": 0.0141,
+  "by_trial": {
+   "ipilimumab_eortc18071": {
+    "mean_error": 7.6,
+    "spread": 0.0,
+    "n": 1
+   }
+  }
+ },
+ "multi_agent": {
+  "runs": 1,
+  "failed": 0,
+  "nhb_mae": 1.0,
+  "within_5": 1,
+  "within_10": 1,
+  "hr_correct": 1,
+  "measure_correct": 1,
+  "bonus_flags_correct": 1,
+  "quotes_verbatim": "1/1",
+  "cost_usd": 0.0077,
+  "by_trial": {
+   "ipilimumab_eortc18071": {
+    "mean_error": 1.0,
+    "spread": 0.0,
+    "n": 1
+   }
+  }
+ },
+ "rag": {
+  "runs": 1,
+  "failed": 0,
+  "nhb_mae": 4.0,
+  "within_5": 1,
+  "within_10": 1,
+  "hr_correct": 0,
+  "measure_correct": 0,
+  "bonus_flags_correct": 1,
+  "quotes_verbatim": "1/1",
+  "cost_usd": 0.0107,
+  "by_trial": {
+   "ipilimumab_eortc18071": {
+    "mean_error": 4.0,
+    "spread": 0.0,
+    "n": 1
+   }
+  }
+ }
+}

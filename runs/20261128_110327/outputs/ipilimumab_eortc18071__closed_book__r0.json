@@ -1,0 +1,102 @@
+{
+ "trial": "ipilimumab_eortc18071",
+ "approach": "closed_book",
+ "repeat": 0,
+ "seed": 1000,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.72,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "",
+   "source_id": "memory"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 9.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.4,
+    "source_id": "memory"
+   },
+   {
+    "name": "Colitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 7.6,
+    "source_id": "memory"
+   },
+   {
+    "name": "Colitis",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Hypophysitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 5.7,
+    "source_id": "memory"
+   },
+   {
+    "name": "Hypophysitis",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Rash",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.1,
+    "source_id": "memory"
+   },
+   {
+    "name": "Rash",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": true,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Values are reported from memory based on published results of EORTC 18071 (Eggermont et al., NEJM 2015 and 2016). Quotes are left empty per instructions. Endocrine toxicities (e.g., hypophysitis) often required permanent hormone replacement therapy (unresolved toxicity at 1 year)."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 590,
+   "completion_tokens": 738,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.00321,
+   "latency_s": 6.14,
+   "generation_id": "gen-1795882027-sF6dHHjdGhot3FrShOeL"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

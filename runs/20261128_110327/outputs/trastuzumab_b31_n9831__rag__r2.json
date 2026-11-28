@@ -1,0 +1,72 @@
+{
+ "trial": "trastuzumab_b31_n9831",
+ "approach": "rag",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.63,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Adding trastuzumab to chemotherapy led to a 37% relative improvement in OS (hazard ratio [HR], 0.63; 95% CI, 0.54 to 0.73; P < .001) and an increase in 10-year OS rate from 75.2% to 84%.",
+   "source_id": "PMID:25332249"
+  },
+  "toxicity_not_assessable": true,
+  "toxicities": [],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Adjuvant trial setting; hr_death is the first efficacy metric hierarchy option supported. Full per-arm adverse event tables across all clinically meaningful toxicities are not provided in the excerpts."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 11942,
+   "completion_tokens": 327,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.003394275,
+   "latency_s": 4.25,
+   "generation_id": "gen-1795881966-EmlZw7jARH5NWykq0k4N"
+  }
+ ],
+ "retrieved_chunks": [
+  "NCT00005970#0",
+  "PMC4589954#11",
+  "PMC4589954#14",
+  "PMC4589954#20",
+  "PMC4589954#21",
+  "PMC4589954#30",
+  "PMC4589954#31",
+  "PMC4589954#33",
+  "PMC4589954#9",
+  "PMC4713247#10",
+  "PMC4713247#18",
+  "PMC4713247#19",
+  "PMC4713247#20",
+  "PMC4713247#5",
+  "PMC4713247#6",
+  "PMC4713247#8",
+  "PMC4713247#9",
+  "PMID:16236738#0",
+  "PMID:16236738#1",
+  "PMID:21768458#1",
+  "PMID:22042958#1",
+  "PMID:22987084#0",
+  "PMID:25332249#0",
+  "PMID:25332249#1",
+  "PMID:26101239#0",
+  "PMID:26469139#0"
+ ],
+ "review_changes": null
+}

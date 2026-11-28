@@ -1,0 +1,104 @@
+{
+ "trial": "ipilimumab_eortc18071",
+ "approach": "multi_agent",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.72,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Analysis: Hazard Ratio (HR) = 0.72 (95% CI 0.58 to 0.88), p 0.0013",
+   "source_id": "NCT00636168"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Immune-related gastrointestinal adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 16.0,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Immune-related gastrointestinal adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.8,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Immune-related hepatic adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 11.0,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Immune-related hepatic adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.2,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Immune-related endocrine adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 8.0,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Immune-related endocrine adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "PMID:25840693"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Adjuvant setting. The first efficacy measure reported in the documents in the priority order is overall survival (hr_death, HR 0.72 from the registry), so it replaces the RFS measure; RFS is noted in the abstract but is lower priority in the ordering. Grade 3-4 immune-related toxicities are taken from the abstract text: gastrointestinal 16% vs <1% and hepatic 11% vs <1%, endocrine 8% vs none. Control percentages reported as <1% are approximated (0.8 and 0.2). The registry gives no CTCAE grades, so the grade 1-2 breakdown is unavailable. Tail-of-curve is not met: at twice the control median RFS (about 34 months) the control arm is near 35% and the experimental arm near 47-50%, below the 50% relative threshold."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 16824,
+   "completion_tokens": 706,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.005210025,
+   "latency_s": 6.32,
+   "generation_id": "gen-1795882114-lkjwudhKW6gg3d2NSXts"
+  },
+  {
+   "step": "review",
+   "model": "anthropic/claude-haiku-5.5",
+   "prompt_tokens": 25247,
+   "completion_tokens": 2789,
+   "reasoning_tokens": 1628,
+   "cost_usd": 0.0039192,
+   "latency_s": 12.62,
+   "generation_id": "gen-1795882120-AN8xygVEWASC0t75vfk6"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": [
+  "Efficacy measure changed from hr_dfs (RFS) to hr_death, since the registry reports an overall survival hazard ratio (0.72) that comes earlier in the priority order.",
+  "Efficacy HR changed to 0.72 with the verbatim OS analysis line as the quote; the RFS median values were removed from the efficacy field because they belong to the superseded measure.",
+  "Added grade 3-4 immune-related hepatic toxicity (11% experimental, approximately 0.2% control) from the abstract, since it is clinical rather than lab-only.",
+  "Control gastrointestinal value kept at 0.8 but noted as approximated from '<1%' in the abstract.",
+  "Notes updated to explain the endpoint choice and why tail-of-curve is not met."
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "trial": "trastuzumab_b31_n9831",
+ "approach": "multi_agent",
+ "repeat": 1,
+ "seed": 1001,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.63,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Adding trastuzumab to chemotherapy led to a 37% relative improvement in OS (hazard ratio [HR], 0.63; 95% CI, 0.54 to 0.73; P < .001) and an increase in 10-year OS rate from 75.2% to 84%.",
+   "source_id": "PMID:25332249"
+  },
+  "toxicity_not_assessable": true,
+  "toxicities": [],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "No per-arm adverse event tables with grade bands were provided. Cardiac event counts (4.0% vs 1.3% at 7 years in B-31) and a 3-year CHF/cardiac death incidence in the trastuzumab group lack grade bands and per-arm control comparators, so they are not listed. Cardiac decline that partly persists is LVEF-based, not described as symptomatic unresolved toxicity."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 26241,
+   "completion_tokens": 321,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.004504275,
+   "latency_s": 5.69,
+   "generation_id": "gen-1795881997-BEJflons9uGP2q98LkFb"
+  },
+  {
+   "step": "review",
+   "model": "anthropic/claude-haiku-5.5",
+   "prompt_tokens": 40113,
+   "completion_tokens": 1630,
+   "reasoning_tokens": 978,
+   "cost_usd": 0.0048263,
+   "latency_s": 7.57,
+   "generation_id": "gen-1795882003-DZO3dXiaE3iEobsgCno4"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": [
+  "Confirmed the hr_death efficacy entry (HR 0.63, verbatim quote, source PMID:25332249) against the documents; no change.",
+  "Confirmed toxicity_not_assessable is true because no grade-banded per-arm toxicity data exist in the documents; no change.",
+  "Confirmed the tail-of-curve bonus is false because no control median OS is given to test the twice-median criterion; no change.",
+  "Confirmed unresolved_toxicity_at_1_year is false because the persistent cardiac decline is not described as symptomatic; no change.",
+  "Clarified the notes to explain why the cardiac event rates were excluded."
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "trial": "ipilimumab_eortc18071",
+ "approach": "closed_book",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.72,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "",
+   "source_id": "memory"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Rash",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.1,
+    "source_id": "memory"
+   },
+   {
+    "name": "Rash",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.2,
+    "source_id": "memory"
+   },
+   {
+    "name": "Pruritus",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.1,
+    "source_id": "memory"
+   },
+   {
+    "name": "Pruritus",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 9.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.4,
+    "source_id": "memory"
+   },
+   {
+    "name": "Colitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 7.7,
+    "source_id": "memory"
+   },
+   {
+    "name": "Colitis",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Hypophysitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 5.6,
+    "source_id": "memory"
+   },
+   {
+    "name": "Hypophysitis",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.4,
+    "source_id": "memory"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": true,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Values reported from memory based on published EORTC 18071 trial results (Eggermont et al., NEJM 2015 and NEJM 2016). Endocrine toxicities such as hypophysitis often required long-term hormone replacement."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 590,
+   "completion_tokens": 951,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.00400875,
+   "latency_s": 7.62,
+   "generation_id": "gen-1795882039-fE0bQtzOCxJQuyWohavd"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

@@ -1,0 +1,138 @@
+{
+ "closed_book": {
+  "runs": 12,
+  "failed": 0,
+  "nhb_mae": 12.2,
+  "within_5": 5,
+  "within_10": 8,
+  "hr_correct": 6,
+  "measure_correct": 9,
+  "bonus_flags_correct": 9,
+  "quotes_verbatim": "0/0",
+  "cost_usd": 0.0438,
+  "by_trial": {
+   "enzalutamide_affirm": {
+    "mean_error": -34.1,
+    "spread": 0.8,
+    "n": 3
+   },
+   "ibrutinib_resonate2": {
+    "mean_error": 2.3,
+    "spread": 7.4,
+    "n": 3
+   },
+   "ipilimumab_eortc18071": {
+    "mean_error": 1.5,
+    "spread": 1.6,
+    "n": 3
+   },
+   "trastuzumab_b31_n9831": {
+    "mean_error": -9.7,
+    "spread": 5.0,
+    "n": 3
+   }
+  }
+ },
+ "full_context": {
+  "runs": 12,
+  "failed": 0,
+  "nhb_mae": 5.8,
+  "within_5": 8,
+  "within_10": 9,
+  "hr_correct": 9,
+  "measure_correct": 12,
+  "bonus_flags_correct": 9,
+  "quotes_verbatim": "15/18",
+  "cost_usd": 0.1569,
+  "by_trial": {
+   "enzalutamide_affirm": {
+    "mean_error": -13.8,
+    "spread": 0.0,
+    "n": 3
+   },
+   "ibrutinib_resonate2": {
+    "mean_error": 1.6,
+    "spread": 5.6,
+    "n": 3
+   },
+   "ipilimumab_eortc18071": {
+    "mean_error": 3.2,
+    "spread": 6.6,
+    "n": 3
+   },
+   "trastuzumab_b31_n9831": {
+    "mean_error": -4.0,
+    "spread": 0.0,
+    "n": 3
+   }
+  }
+ },
+ "multi_agent": {
+  "runs": 12,
+  "failed": 0,
+  "nhb_mae": 6.2,
+  "within_5": 7,
+  "within_10": 9,
+  "hr_correct": 8,
+  "measure_correct": 11,
+  "bonus_flags_correct": 9,
+  "quotes_verbatim": "18/18",
+  "cost_usd": 0.1565,
+  "by_trial": {
+   "enzalutamide_affirm": {
+    "mean_error": -13.8,
+    "spread": 0.0,
+    "n": 3
+   },
+   "ibrutinib_resonate2": {
+    "mean_error": 3.7,
+    "spread": 8.4,
+    "n": 3
+   },
+   "ipilimumab_eortc18071": {
+    "mean_error": 2.0,
+    "spread": 3.0,
+    "n": 3
+   },
+   "trastuzumab_b31_n9831": {
+    "mean_error": -5.3,
+    "spread": 4.0,
+    "n": 3
+   }
+  }
+ },
+ "rag": {
+  "runs": 12,
+  "failed": 0,
+  "nhb_mae": 6.8,
+  "within_5": 8,
+  "within_10": 9,
+  "hr_correct": 6,
+  "measure_correct": 9,
+  "bonus_flags_correct": 9,
+  "quotes_verbatim": "17/18",
+  "cost_usd": 0.0846,
+  "by_trial": {
+   "enzalutamide_affirm": {
+    "mean_error": -13.8,
+    "spread": 0.0,
+    "n": 3
+   },
+   "ibrutinib_resonate2": {
+    "mean_error": 2.4,
+    "spread": 11.6,
+    "n": 3
+   },
+   "ipilimumab_eortc18071": {
+    "mean_error": 4.0,
+    "spread": 0.0,
+    "n": 3
+   },
+   "trastuzumab_b31_n9831": {
+    "mean_error": -4.0,
+    "spread": 0.0,
+    "n": 3
+   }
+  }
+ }
+}

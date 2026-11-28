@@ -1,0 +1,74 @@
+{
+ "trial": "trastuzumab_b31_n9831",
+ "approach": "closed_book",
+ "repeat": 0,
+ "seed": 1000,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.67,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "",
+   "source_id": "memory"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Congestive heart failure / cardiac events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.1,
+    "source_id": "memory"
+   },
+   {
+    "name": "Congestive heart failure / cardiac events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Sensory neuropathy",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.6,
+    "source_id": "memory"
+   },
+   {
+    "name": "Sensory neuropathy",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 3.2,
+    "source_id": "memory"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Values derived from memory based on the joint analysis of NSABP B-31 and NCCTG N9831 published in the New England Journal of Medicine (Romond et al., 2005)."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 629,
+   "completion_tokens": 306,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.00161925,
+   "latency_s": 3.99,
+   "generation_id": "gen-1795881943-9mYjgBfJeAAVUEXRMJJA"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

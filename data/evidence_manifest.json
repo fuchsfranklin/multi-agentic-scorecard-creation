@@ -1,0 +1,59 @@
+{
+ "enzalutamide_affirm": {
+  "trial": "enzalutamide_affirm",
+  "docs": [
+   "PMID:22894553",
+   "PMID:25104109",
+   "PMID:26278649",
+   "PMID:25917876",
+   "PMID:25361992",
+   "PMID:25171902",
+   "PMID:25123978",
+   "PMC4580721",
+   "PMC4312486",
+   "PMC4269344",
+   "NCT00974311"
+  ],
+  "chars": 187068,
+  "sha256": "98ca21cee04a328d42431998ab8dc864b6a51023864941a4f7324e76b203f391"
+ },
+ "trastuzumab_b31_n9831": {
+  "trial": "trastuzumab_b31_n9831",
+  "docs": [
+   "PMID:16236738",
+   "PMID:21768458",
+   "PMID:26101239",
+   "PMID:25332249",
+   "PMID:22987084",
+   "PMID:26469139",
+   "PMID:26429296",
+   "PMID:25605861",
+   "PMID:22042958",
+   "PMC4713247",
+   "PMC4589954",
+   "NCT00004067",
+   "NCT00005970"
+  ],
+  "chars": 92929,
+  "sha256": "0c2e45e4d256966bc7dab4c689c3b1d7556c1466a46897f57755e951bfe7d1fd"
+ },
+ "ipilimumab_eortc18071": {
+  "trial": "ipilimumab_eortc18071",
+  "docs": [
+   "PMID:25840693",
+   "NCT00636168"
+  ],
+  "chars": 34437,
+  "sha256": "d349a0004c147778ff9c666d376057c669d2638ecd4ab3e6929be52ba7152b39"
+ },
+ "ibrutinib_resonate2": {
+  "trial": "ibrutinib_resonate2",
+  "docs": [
+   "PMID:26639149",
+   "PMC4722809",
+   "NCT01722487"
+  ],
+  "chars": 48960,
+  "sha256": "afadd836cceaa035d26d3b6fa1304be829aacb2cff8aa5cac021ac260cdbea22"
+ }
+}

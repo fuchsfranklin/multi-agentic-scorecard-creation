@@ -1,0 +1,67 @@
+{
+ "trial": "trastuzumab_b31_n9831",
+ "approach": "multi_agent",
+ "repeat": 0,
+ "seed": 1000,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.63,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Adding trastuzumab to chemotherapy led to a 37% relative improvement in OS (hazard ratio [HR], 0.63; 95% CI, 0.54 to 0.73; P < .001) and an increase in 10-year OS rate from 75.2% to 84%.",
+   "source_id": "PMID:25332249"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Congestive heart failure (class III or IV) or death from cardiac causes, 3-year cumulative incidence",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.1,
+    "source_id": "PMID:16236738"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Adjuvant setting; hr_death (OS HR 0.63) is the first adjuvant measure in the priority list and is quoted verbatim from the 2014 joint OS analysis. Medians are not reported, so the tail-of-curve bonus cannot be assessed and is false. The only per-arm toxicity data are cardiac: a 3-year composite of class III/IV CHF or cardiac death of 4.1% in the B-31 trastuzumab group (control arm not given). The 2012 B-31 cardiac event rates (4.0% vs 1.3%) have no grade band and were not used. No grade-banded adverse-event tables were provided for other toxicities."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 26241,
+   "completion_tokens": 330,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.004538025,
+   "latency_s": 4.37,
+   "generation_id": "gen-1795881983-aQ81Uv1j2UUi1XZyg6By"
+  },
+  {
+   "step": "review",
+   "model": "anthropic/claude-haiku-5.5",
+   "prompt_tokens": 40133,
+   "completion_tokens": 2066,
+   "reasoning_tokens": 1274,
+   "cost_usd": 0.0050463,
+   "latency_s": 9.39,
+   "generation_id": "gen-1795881988-QOF3rok3dBMW0KBI2zqD"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": [
+  "Set toxicity_not_assessable to false because the documents do report a per-arm cardiac toxicity figure (4.1% in the trastuzumab group, PMID:16236738).",
+  "Added one experimental-arm toxicity entry: class III/IV CHF or cardiac death, grade 3-4, 4.1%, sourced to PMID:16236738.",
+  "Updated notes to explain the cardiac-only toxicity data, why the 2012 cardiac rates were excluded (no grade band), and why the tail bonus is false (no medians reported)."
+ ]
+}

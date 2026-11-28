@@ -1,0 +1,103 @@
+{
+ "trial": "ipilimumab_eortc18071",
+ "approach": "multi_agent",
+ "repeat": 0,
+ "seed": 1000,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_dfs",
+   "hazard_ratio": 0.75,
+   "experimental_value": 26.1,
+   "control_value": 17.1,
+   "quote": "Median recurrence-free survival was 26.1 months (95% CI 19.3-39.3) in the ipilimumab group versus 17.1 months (95% CI 13.4-21.6) in the placebo group (hazard ratio 0.75; 95% CI 0.64-0.90; p=0.0013)",
+   "source_id": "PMID:25840693"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Gastrointestinal immune-related adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 16,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Hepatic immune-related adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 11,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Endocrine immune-related adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 8,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Gastrointestinal immune-related adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.8,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Hepatic immune-related adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.2,
+    "source_id": "PMID:25840693"
+   },
+   {
+    "name": "Endocrine immune-related adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0,
+    "source_id": "PMID:25840693"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Adjuvant setting; RFS reported as the primary endpoint, so hr_dfs/median_dfs is used. Medians 26.1 vs 17.1 months and HR 0.75 match the abstract (registry gives 26.09 and 17.05). The tail-of-curve bonus fails: at twice the control median (about 34.2 months), the 3-year RFS of 46.5% vs 34.8% is a ratio of about 1.34, below the 1.5 threshold. The registry gives no CTCAE grades, so grade-band toxicity comes only from the abstract's grade 3-4 immune-related AE summaries (ipilimumab 16%, 11%, 8%; placebo 0.8% and 0.2% are derived from the abstract's 4 and 1 patient counts, and endocrine is none). Registry grade-less per-arm AE counts were not used because grade bands cannot be assigned. No symptomatic treatment-related toxicity at one year is described."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 16824,
+   "completion_tokens": 372,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.0039609,
+   "latency_s": 6.3,
+   "generation_id": "gen-1795881769-L8TJhNPxFV3VpruCXBQS"
+  },
+  {
+   "step": "review",
+   "model": "anthropic/claude-haiku-5.5",
+   "prompt_tokens": 24850,
+   "completion_tokens": 2467,
+   "reasoning_tokens": 1269,
+   "cost_usd": 0.0037185,
+   "latency_s": 12.02,
+   "generation_id": "gen-1795881775-THSgMCOAP5RfZIg6SB92"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": [
+  "Changed toxicity_not_assessable from true to false because the abstract gives per-arm grade 3-4 immune-related AE incidences.",
+  "Added experimental grade 3-4 toxicities from the abstract: gastrointestinal 16%, hepatic 11%, endocrine 8%.",
+  "Added control grade 3-4 toxicities from the abstract: gastrointestinal 0.8% (4 patients), hepatic 0.2% (1 patient), endocrine 0%.",
+  "Revised notes to explain the grade-band source and the tail-of-curve failure."
+ ]
+}

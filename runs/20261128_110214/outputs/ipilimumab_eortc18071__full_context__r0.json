@@ -1,0 +1,45 @@
+{
+ "trial": "ipilimumab_eortc18071",
+ "approach": "full_context",
+ "repeat": 0,
+ "seed": 1000,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_dfs",
+   "hazard_ratio": 0.75,
+   "experimental_value": 26.1,
+   "control_value": 17.1,
+   "quote": "Median recurrence-free survival was 26.1 months (95% CI 19.3-39.3) in the ipilimumab group versus 17.1 months (95% CI 13.4-21.6) in the placebo group (hazard ratio 0.75; 95% CI 0.64-0.90; p=0.0013)",
+   "source_id": "PMID:25840693"
+  },
+  "toxicity_not_assessable": true,
+  "toxicities": [],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Adjuvant setting. Recurrence-free survival is reported as the primary endpoint (hr_dfs = 0.75). CTGov data lacks CTCAE toxicity grades, and the publication only reports overall organ-class level immune-related AEs rather than comprehensive per-arm CTCAE grade-banded toxicity incidences."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 16824,
+   "completion_tokens": 383,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.01405425,
+   "latency_s": 4.18,
+   "generation_id": "gen-1795881765-AR1pLh8I6YhYHTAo4fOT"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

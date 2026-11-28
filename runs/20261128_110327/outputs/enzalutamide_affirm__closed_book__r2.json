@@ -1,0 +1,200 @@
+{
+ "trial": "enzalutamide_affirm",
+ "approach": "closed_book",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.63,
+   "experimental_value": 18.4,
+   "control_value": 13.6,
+   "quote": "",
+   "source_id": "memory"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 28.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 6.3,
+    "source_id": "memory"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 21.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 7.3,
+    "source_id": "memory"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 20.2,
+    "source_id": "memory"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.1,
+    "source_id": "memory"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 17.2,
+    "source_id": "memory"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.3,
+    "source_id": "memory"
+   },
+   {
+    "name": "Hot flush",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 20.3,
+    "source_id": "memory"
+   },
+   {
+    "name": "Hot flush",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 10.3,
+    "source_id": "memory"
+   },
+   {
+    "name": "Musculoskeletal pain",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 12.6,
+    "source_id": "memory"
+   },
+   {
+    "name": "Musculoskeletal pain",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.4,
+    "source_id": "memory"
+   },
+   {
+    "name": "Musculoskeletal pain",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 12.5,
+    "source_id": "memory"
+   },
+   {
+    "name": "Musculoskeletal pain",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.3,
+    "source_id": "memory"
+   },
+   {
+    "name": "Headache",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 11.2,
+    "source_id": "memory"
+   },
+   {
+    "name": "Headache",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 0.9,
+    "source_id": "memory"
+   },
+   {
+    "name": "Headache",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 5.5,
+    "source_id": "memory"
+   },
+   {
+    "name": "Headache",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Seizure",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Seizure",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 0.6,
+    "source_id": "memory"
+   },
+   {
+    "name": "Seizure",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Seizure",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Values are extracted from memory based on the published AFFIRM trial results (Scher HI et al., N Engl J Med 2012). Bonus criteria are set to false/null because no trial documents are provided to supply required supporting verbatim quotes."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 582,
+   "completion_tokens": 1535,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.00619275,
+   "latency_s": 10.38,
+   "generation_id": "gen-1795881856-3BQDKd96rrHKM8VAeDLy"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

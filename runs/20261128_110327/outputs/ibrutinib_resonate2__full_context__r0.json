@@ -1,0 +1,319 @@
+{
+ "trial": "ibrutinib_resonate2",
+ "approach": "full_context",
+ "repeat": 0,
+ "seed": 1000,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.16,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Ibrutinib significantly prolonged overall survival; the estimated survival rate at 24 months was 98% with ibrutinib versus 85% with chlorambucil, with a relative risk of death that was 84% lower in the ibrutinib group than in the chlorambucil group (hazard ratio, 0.16; P=0.001).",
+   "source_id": "PMID:26639149"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 38.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 17.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 29.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 33.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 5.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Cough",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 22.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Cough",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 15.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Nausea",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 22.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Nausea",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 39.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Peripheral edema",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 19.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Peripheral edema",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 9.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Dry eye",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 17.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Dry eye",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 5.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Arthralgia",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 16.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Arthralgia",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 7.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Vomiting",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 13.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Vomiting",
+    "arm": "control",
+    "grade_band": "1-2",
+    "frequency_pct": 20.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Hypertension",
+    "arm": "experimental",
+    "grade_band": "1-2",
+    "frequency_pct": 10.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Hypertension",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Hypertension",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Febrile neutropenia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Febrile neutropenia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Cellulitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Cellulitis",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Syncope",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Syncope",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Efficacy selected is hr_death per advanced disease hierarchy (median OS not reached in either arm). Lab-only toxicities (neutropenia, anemia, decreased platelet count, hyponatremia, thrombocytopenia, hemolytic anemia) were excluded."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 17529,
+   "completion_tokens": 2896,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.02400675,
+   "latency_s": 18.05,
+   "generation_id": "gen-1795882199-zCcH7FOVr6azT3jr7Rcv"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

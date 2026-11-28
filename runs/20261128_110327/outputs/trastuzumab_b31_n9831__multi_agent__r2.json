@@ -1,0 +1,60 @@
+{
+ "trial": "trastuzumab_b31_n9831",
+ "approach": "multi_agent",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.67,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Trastuzumab therapy was associated with a 33 percent reduction in the risk of death (P=0.015).",
+   "source_id": "PMID:16236738"
+  },
+  "toxicity_not_assessable": true,
+  "toxicities": [],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "The first document in order that reports a death hazard reduction is PMID:16236738 (2005), which gives a 33% reduction in risk of death, i.e. HR about 0.67. The later definitive OS analysis (PMID:25332249, HR 0.63) is retained in the notes. The documents give no per-arm toxicity table; the cardiac figures reported are trial-level, not per-arm grade-banded, so toxicity_not_assessable is true. The 2005 hr_dfs of 0.48 is not used because hr_death ranks first."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 26241,
+   "completion_tokens": 374,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.004703025,
+   "latency_s": 4.27,
+   "generation_id": "gen-1795882010-SmIuFV5thRXqqjdEZXub"
+  },
+  {
+   "step": "review",
+   "model": "anthropic/claude-haiku-5.5",
+   "prompt_tokens": 40155,
+   "completion_tokens": 1995,
+   "reasoning_tokens": 1311,
+   "cost_usd": 0.005013,
+   "latency_s": 8.92,
+   "generation_id": "gen-1795882014-5WglGRdWuLTL3HNswC1o"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": [
+  "Changed hazard_ratio from 0.63 (PMID:25332249) to 0.67 and replaced the quote and source_id with the 2005 report (PMID:16236738), because it is the first document in order that reports a death hazard reduction (33% reduction in risk of death, P=0.015).",
+  "Updated notes to explain the source choice and why the HR 0.63 OS figure and the hr_dfs 0.48 figure were not used as the primary efficacy value.",
+  "Kept toxicity_not_assessable true with an empty toxicity list, since the documents give no per-arm grade-banded toxicity data.",
+  "Confirmed bonus fields as false: the 10-year OS figures do not meet the tail-of-curve threshold, and no palliation, QoL or TFI evidence is present."
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "trial": "trastuzumab_b31_n9831",
+ "approach": "closed_book",
+ "repeat": 2,
+ "seed": 1002,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.67,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "",
+   "source_id": "memory"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Congestive heart failure / Cardiac toxicity",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Congestive heart failure / Cardiac toxicity",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.9,
+    "source_id": "memory"
+   },
+   {
+    "name": "Neuropathy - sensory",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.6,
+    "source_id": "memory"
+   },
+   {
+    "name": "Neuropathy - sensory",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Dyspnea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.5,
+    "source_id": "memory"
+   },
+   {
+    "name": "Dyspnea",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.5,
+    "source_id": "memory"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": true,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Values are reported from memory based on the joint analysis of NSABP B-31 and NCCTG N9831 (Romond et al., NEJM 2005 and subsequent updates, e.g., Perez et al., JCO 2014). Medians were not reached for DFS or OS; HR for OS was approximately 0.67 (33% reduction in the risk of death). Symptomatic cardiac dysfunction persisted in a subset of patients at 1 year follow-up."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 629,
+   "completion_tokens": 672,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.00299175,
+   "latency_s": 5.92,
+   "generation_id": "gen-1795881951-CHjppaKIU2MpiYuIvbzN"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

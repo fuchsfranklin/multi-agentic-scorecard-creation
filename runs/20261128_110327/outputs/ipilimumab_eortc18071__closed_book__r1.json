@@ -1,0 +1,116 @@
+{
+ "trial": "ipilimumab_eortc18071",
+ "approach": "closed_book",
+ "repeat": 1,
+ "seed": 1001,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.72,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "",
+   "source_id": "memory"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 9.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Diarrhea",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.4,
+    "source_id": "memory"
+   },
+   {
+    "name": "Colitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 7.6,
+    "source_id": "memory"
+   },
+   {
+    "name": "Colitis",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Hypophysitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 5.6,
+    "source_id": "memory"
+   },
+   {
+    "name": "Hypophysitis",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "memory"
+   },
+   {
+    "name": "Rash",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.3,
+    "source_id": "memory"
+   },
+   {
+    "name": "Rash",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.2,
+    "source_id": "memory"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.8,
+    "source_id": "memory"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.6,
+    "source_id": "memory"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": true,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "Values are extracted from memory for EORTC 18071 (Eggermont et al., NEJM 2015 and NEJM 2016). Endocrine immune-related toxicities (such as hypophysitis requiring ongoing hormone replacement) frequently remain unresolved beyond 1 year."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 590,
+   "completion_tokens": 841,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.00359625,
+   "latency_s": 5.95,
+   "generation_id": "gen-1795882033-t660cQi8Xwnpb5ua8X7v"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": null
+}

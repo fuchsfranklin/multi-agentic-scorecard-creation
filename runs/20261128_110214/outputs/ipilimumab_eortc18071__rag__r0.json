@@ -1,0 +1,103 @@
+{
+ "trial": "ipilimumab_eortc18071",
+ "approach": "rag",
+ "repeat": 0,
+ "seed": 1000,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.72,
+   "experimental_value": 86.6,
+   "control_value": null,
+   "quote": "Overall Survival in the Intent to Treat (ITT) Population [MEDIAN, Months, time frame: From June 2008 to January 2016 (approximately 90 months)] Ipilimumab 10mg/kg: 86.60 (86.60 to NA) Placebo: NA (59.30 to NA) Analysis: Hazard Ratio (HR) = 0.72 (95% CI 0.58 to 0.88), p 0.0013",
+   "source_id": "NCT00636168#2"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Gastrointestinal immune-related adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 16.0,
+    "source_id": "PMID:25840693#1"
+   },
+   {
+    "name": "Gastrointestinal immune-related adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.8,
+    "source_id": "PMID:25840693#1"
+   },
+   {
+    "name": "Hepatic immune-related adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 11.0,
+    "source_id": "PMID:25840693#1"
+   },
+   {
+    "name": "Hepatic immune-related adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.2,
+    "source_id": "PMID:25840693#1"
+   },
+   {
+    "name": "Endocrine immune-related adverse events",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 8.0,
+    "source_id": "PMID:25840693#1"
+   },
+   {
+    "name": "Endocrine immune-related adverse events",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 0.0,
+    "source_id": "PMID:25840693#1"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "EORTC 18071 is in the adjuvant melanoma setting. The primary endpoint was recurrence-free survival (RFS), but overall survival HR is reported (HR 0.72). QoL, palliation, and TFI are not applicable for adjuvant trials or not statistically significantly improved."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 10029,
+   "completion_tokens": 851,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.010713,
+   "latency_s": 6.84,
+   "generation_id": "gen-1795881758-3SZEByYTMETYj4pgmgem"
+  }
+ ],
+ "retrieved_chunks": [
+  "NCT00636168#0",
+  "NCT00636168#1",
+  "NCT00636168#14",
+  "NCT00636168#15",
+  "NCT00636168#16",
+  "NCT00636168#2",
+  "NCT00636168#22",
+  "NCT00636168#23",
+  "NCT00636168#4",
+  "NCT00636168#5",
+  "NCT00636168#7",
+  "PMID:25840693#0",
+  "PMID:25840693#1",
+  "PMID:25840693#2"
+ ],
+ "review_changes": null
+}

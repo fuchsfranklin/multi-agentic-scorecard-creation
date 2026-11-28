@@ -1,0 +1,196 @@
+{
+ "trial": "ibrutinib_resonate2",
+ "approach": "multi_agent",
+ "repeat": 1,
+ "seed": 1001,
+ "extraction": {
+  "efficacy": {
+   "measure": "hr_death",
+   "hazard_ratio": 0.16,
+   "experimental_value": null,
+   "control_value": null,
+   "quote": "Ibrutinib significantly prolonged overall survival; the estimated survival rate at 24 months was 98% with ibrutinib versus 85% with chlorambucil, with a relative risk of death that was 84% lower in the ibrutinib group than in the chlorambucil group (hazard ratio, 0.16; P=0.001).",
+   "source_id": "PMID:26639149"
+  },
+  "toxicity_not_assessable": false,
+  "toxicities": [
+   {
+    "name": "Diarrhea",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Hypertension",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 4.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 3.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Cellulitis",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Febrile neutropenia",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Syncope",
+    "arm": "experimental",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Fatigue",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 5.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pneumonia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Maculopapular rash",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Abdominal pain",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Upper respiratory tract infection",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Pleural effusion",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 1.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Febrile neutropenia",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   },
+   {
+    "name": "Syncope",
+    "arm": "control",
+    "grade_band": "3-4",
+    "frequency_pct": 2.0,
+    "source_id": "PMC4722809"
+   }
+  ],
+  "unresolved_toxicity_at_1_year": false,
+  "bonus": {
+   "tail_of_curve": false,
+   "tail_endpoint": "none",
+   "tail_quote": "",
+   "palliation": false,
+   "palliation_quote": "",
+   "qol": false,
+   "qol_quote": "",
+   "tfi_improvement_pct": null,
+   "tfi_quote": ""
+  },
+  "notes": "hr_death is the first advanced-setting measure the documents report (HR 0.16 for death, P=0.001). Grade 1-2 toxicity entries were removed because the documents give only any-grade incidence for those events, not grade 1-2 percentages. Grade 3-4 entries use the grade>=3 adverse-event table. Laboratory-only cytopenias and electrolyte abnormalities were excluded. Median OS was not reached, so no tail-of-curve claim is supported."
+ },
+ "calls": [
+  {
+   "step": "extract",
+   "model": "google/gemini-3.8-flash",
+   "prompt_tokens": 17529,
+   "completion_tokens": 2556,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.012206475,
+   "latency_s": 16.61,
+   "generation_id": "gen-1795882278-BSdUN1kNEibR0MWhucyX"
+  },
+  {
+   "step": "review",
+   "model": "anthropic/claude-haiku-5.5",
+   "prompt_tokens": 27444,
+   "completion_tokens": 4513,
+   "reasoning_tokens": 2644,
+   "cost_usd": 0.0050009,
+   "latency_s": 17.08,
+   "generation_id": "gen-1795882295-2bep2B8XcMIaPiklGPFw"
+  }
+ ],
+ "retrieved_chunks": null,
+ "review_changes": [
+  "Removed all grade 1-2 toxicity entries: the documents give only any-grade incidence (e.g., diarrhea 42%, fatigue 30%), not grade 1-2 percentages, so the derived values (38, 29, 33, etc.) were unsupported.",
+  "Corrected control-arm fatigue grade 1-2 entry (33%) by removing it, since no grade 1-2 data exist in the documents.",
+  "Added grade 3-4 febrile neutropenia for both arms (2% each) from the grade>=3 adverse-event table.",
+  "Kept the hr_death measure, HR 0.16, and PMID quote, which the documents support verbatim.",
+  "Confirmed the grade 3-4 values for the other listed toxicities (diarrhea, fatigue, hypertension, pneumonia, rash, abdominal pain, URTI, pleural effusion, cellulitis, syncope) against the grade>=3 table.",
+  "Updated notes to explain the grade-band exclusions and the reason no tail-of-curve claim is made."
+ ]
+}

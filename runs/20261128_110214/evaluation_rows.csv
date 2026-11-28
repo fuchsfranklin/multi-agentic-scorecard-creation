@@ -1,0 +1,5 @@
+approach,bonus_error,cb_error,cost_usd,hr,hr_ok,measure_ok,nhb,nhb_error,palliation_ok,qol_ok,quotes_found,quotes_total,repeat,tail_ok,tox_error,trial
+closed_book,0.0,3.0,0.00321,0.72,False,False,18.0,0.6,True,True,0,0,0,True,-2.4,ipilimumab_eortc18071
+full_context,0.0,0.0,0.01405425,0.75,True,True,25.0,7.6,True,True,1,1,0,True,7.6,ipilimumab_eortc18071
+multi_agent,0.0,0.0,0.007679399999999999,0.75,True,True,18.4,1.0,True,True,1,1,0,True,1.0,ipilimumab_eortc18071
+rag,0.0,3.0,0.010713,0.72,False,False,21.4,4.0,True,True,1,1,0,True,1.0,ipilimumab_eortc18071

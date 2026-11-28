@@ -1,0 +1,45 @@
+{
+ "started": "2026-11-28T11:03:27",
+ "package_version": "4.0.0",
+ "git_commit": "unknown",
+ "python": "3.11.9",
+ "mock": false,
+ "extractor_model": "google/gemini-3.8-flash",
+ "reviewer_model": "anthropic/claude-haiku-5.5",
+ "reasoning_effort": "low",
+ "embedding_model": "BAAI/bge-small-en-v1.5",
+ "repeats": 3,
+ "trials": [
+  "enzalutamide_affirm",
+  "trastuzumab_b31_n9831",
+  "ipilimumab_eortc18071",
+  "ibrutinib_resonate2"
+ ],
+ "approaches": [
+  "closed_book",
+  "rag",
+  "full_context",
+  "multi_agent"
+ ],
+ "max_spend_usd": 0.5,
+ "rag_queries": [
+  "hazard ratio for death overall survival",
+  "disease-free or recurrence-free survival hazard ratio",
+  "progression-free survival median months",
+  "grade 3 or 4 adverse events by treatment group",
+  "adverse events any grade incidence table",
+  "quality of life patient-reported outcomes",
+  "pain palliation symptom improvement",
+  "survival rate at 2 or 3 years Kaplan-Meier"
+ ],
+ "evidence": {
+  "enzalutamide_affirm": "98ca21cee04a328d42431998ab8dc864b6a51023864941a4f7324e76b203f391",
+  "trastuzumab_b31_n9831": "0c2e45e4d256966bc7dab4c689c3b1d7556c1466a46897f57755e951bfe7d1fd",
+  "ipilimumab_eortc18071": "d349a0004c147778ff9c666d376057c669d2638ecd4ab3e6929be52ba7152b39",
+  "ibrutinib_resonate2": "afadd836cceaa035d26d3b6fa1304be829aacb2cff8aa5cac021ac260cdbea22"
+ },
+ "finished": "2026-11-28T11:12:14",
+ "llm_calls": 60,
+ "spent_usd": 0.4418,
+ "stopped_early": null
+}
